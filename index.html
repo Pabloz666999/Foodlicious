@@ -1,0 +1,542 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project1</title>
+
+    <!-- 
+- favicon
+-->
+<link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+<!-- 
+- custom css link
+-->
+<link rel="stylesheet" href="./assets/css/style.css">
+<link rel="stylesheet" href="style.css">
+<!-- 
+- google font link
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Open+Sans:wght@400;500;700&family=Poppins:wght@400;600&display=swap"
+rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const navLinks = document.querySelectorAll(".navbar-m");
+        const sections = document.querySelectorAll(".menu-list");
+
+        // Menyembunyikan semua menu kecuali breakfast saat pertama kali dimuat
+        sections.forEach(section => {
+            section.style.display = "none";
+        });
+        document.getElementById("breakfast").style.display = "flex"; 
+        // Menambahkan event listener untuk setiap menu navbar
+        navLinks.forEach(link => {
+            link.addEventListener("click", function (e) {
+                e.preventDefault(); // Mencegah perilaku default dari anchor tag
+                const targetId = this.getAttribute("href").substring(1); // Mengambil ID target
+
+                // Menyembunyikan semua menu
+                sections.forEach(section => {
+                    section.style.display = "none";
+                });
+
+                // Menampilkan menu yang dipilih
+                document.getElementById(targetId).style.display = "flex";
+            });
+        });
+    });
+</script>
+
+
+<body id="top">
+
+<!-- 
+- #HEADER
+-->
+<header class="header" data-header>
+<div class="container">
+
+    <a href="#">
+    <h1 class="logo"><span>Food</span>Licious</h1>
+    </a>
+
+    <nav class="navbar container">
+    <ul class="navbar-list">
+
+        <li>
+            <a href="#home" class="navbar-link active">Home</a>
+        </li>
+
+        <li>
+            <a href="#menu" class="navbar-link" data-nav-link>Menu</a>
+        </li>
+
+        <li>
+            <a href="#events" class="navbar-link"data-nav-link>Events</a>
+        </li>
+
+        <li>
+            <a href="#galery" class="navbar-link"data-nav-link>Galery</a>
+        </li>
+
+        <li>
+            <a href="#about" class="navbar-link"data-nav-link>About</a>
+        </li>
+
+        <li>
+            <a href="#contact" class="navbar-link"data-nav-link>Contact</a>
+        </li>
+
+        <a href="#" class="btn btn-primary"data-nav-link>Booking</a>
+    </ul>
+    </nav>
+
+</div>
+</header>
+
+<main>
+<article>
+
+    <section class="hero" id="home">
+    <div class="container">
+
+        <div class="hero-banner">
+        <img src="banner-hero.jpg" class="img-cover"> 
+        </div>
+
+        <div class="hero-content">
+        <h2 class="hero-title"><strong>ENJOY YOUR DELICIOUS FOOD</strong></h2>
+        <p class="hero-text">
+            Adipisicing elit. Neque nulla voluptatum eos repellat deserunt nesciunt tempore porro totam.
+        </p>
+
+        <div class="btn-group">
+            <a href="#menu" class="btn btn-primary red">SEE OUR MENU</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/bayuuidk/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        </div>
+
+    </div>
+    </section>
+
+
+    <!-- 
+    - #MENU
+    -->
+
+    <section class="section menu" id="menu">
+        <div class="container">
+      
+          <!-- Navbar Menu -->
+          <nav class="navbar container">
+            <ul class="navbar-menu">
+              <li><a href="#breakfast" class="navbar-m active">Breakfast</a></li>
+              <li><a href="#lunch" class="navbar-m">Lunch</a></li>
+              <li><a href="#dinner" class="navbar-m">Dinner</a></li>
+              <li><a href="#drinks" class="navbar-m">Drinks</a></li>
+            </ul>
+          </nav>
+      
+          <p class="section-subtitle">MENU</p>
+      
+          <h2 class="h2 section-title" id="menu-title">BREAKFAST</h2>
+      
+          <!-- Wrapper untuk menampilkan menu -->
+          <div class="menu-container">
+      
+            <!-- MENU BREAKFAST -->
+            <ul id="breakfast" class="menu-list">
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="breakfast-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-breakfast">
+                  </figure>
+                  <h3 class="breakfast-title">Italian Sauce Mushroom</h3>
+                  <p class="breakfast-tag">$69.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="breakfast-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-breakfast">
+                  </figure>
+                  <h3 class="breakfast-title">Italian Sauce Mushroom</h3>
+                  <p class="breakfast-tag">$69.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="breakfast-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-breakfast">
+                  </figure>
+                  <h3 class="breakfast-title">Italian Sauce Mushroom</h3>
+                  <p class="breakfast-tag">$69.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="breakfast-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-breakfast">
+                  </figure>
+                  <h3 class="breakfast-title">Italian Sauce Mushroom</h3>
+                  <p class="breakfast-tag">$69.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="breakfast-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-breakfast">
+                  </figure>
+                  <h3 class="breakfast-title">Italian Sauce Mushroom</h3>
+                  <p class="breakfast-tag">$69.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="breakfast-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-breakfast">
+                  </figure>
+                  <h3 class="breakfast-title">Italian Sauce Mushroom</h3>
+                  <p class="breakfast-tag">$69.00</p>
+                </div>
+              </li>
+            </ul>
+            
+      
+            <!-- MENU LUNCH -->
+            <ul id="lunch" class="menu-list">
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="chicken-salad.jpg" width="1181" height="843" loading="lazy" alt="menu-lunch">
+                  </figure>
+                  <h3 class="breakfast-title">Grilled Chicken Salad</h3>
+                  <p class="breakfast-tag">$79.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="chicken-salad.jpg" width="1181" height="843" loading="lazy" alt="menu-lunch">
+                  </figure>
+                  <h3 class="breakfast-title">Grilled Chicken Salad</h3>
+                  <p class="breakfast-tag">$79.00</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="chicken-salad.jpg" width="1181" height="843" loading="lazy" alt="menu-lunch">
+                  </figure>
+                  <h3 class="breakfast-title">Grilled Chicken Salad</h3>
+                  <p class="breakfast-tag">$79.00</p>
+                </div>
+              </li>
+            </ul>
+      
+            <!-- MENU DINNER -->
+            <ul id="dinner" class="menu-list">
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="dinner-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-dinner">
+                  </figure>
+                  <h3 class="breakfast-title">Steak & Mashed Potatoes</h3>
+                  <p class="breakfast-tag">$99.00</p>
+                </div>
+              </li>
+            </ul>
+      
+            <!-- MENU DRINKS -->
+            <ul id="drinks" class="menu-list">
+              <li>
+                <div class="breakfast-card">
+                  <figure class="card-banner">
+                    <img src="drinks-mushroom.png" width="1181" height="843" loading="lazy" alt="menu-drinks">
+                  </figure>
+                  <h3 class="breakfast-title">Strawberry Smoothie</h3>
+                  <p class="breakfast-tag">$39.00</p>
+                </div>
+              </li>
+            </ul>
+      
+          </div> <!-- End menu-container -->
+      
+        </div>
+      </section>
+      
+
+    <!-- 
+    - #EVENT
+    -->
+
+    <section class="section event" id="events">
+    <div class="container">
+
+        <p class="section-subtitle">Latest Events</p>
+
+        <h2 class="h2 section-title">Checkout Our Events</h2>
+
+        <p class="section-text">
+        Dliquip ex ea commo do conse namber onequa ute irure dolor in reprehen derit in voluptate
+        </p>
+
+        <ul class="event-list">
+        
+        <li>
+            <div class="event-card">
+
+            <figure class="event-banner">
+                <a href="#">
+                <img src="https://i.pinimg.com/736x/1d/ea/9e/1dea9e73b12c786796c6771bfac4e723.jpg" width="1181" height="843" loading="lazy"
+                    class="img-cover">
+                </a>
+            </figure>
+
+            <a href="#" class="card-tag">Grill Time</a>
+
+            <h3 class="card-title">
+                <a href="#">Jim Morisson Says when the musics over turn off the light</a>
+            </h3>
+
+            </div>
+        </li>
+
+        <li>
+            <div class="event-card">
+
+            <figure class="event-banner">
+                <a href="#">
+                <img src="https://static.promediateknologi.id/crop/0x0:0x0/0x0/webp/photo/p3/27/2024/04/24/Ilustrasi-Live-Music-di-Puncak-Becici-Yogyakarta-1145078785.jpg" width="1181" height="843" loading="lazy"
+                    class="img-cover">
+                </a>
+            </figure>
+
+            <a href="#" class="card-tag">Live Music</a>
+
+            <h3 class="card-title">
+                <a href="#">Jim Morisson Says when the musics over turn off the light</a>
+            </h3>
+
+            </div>
+        </li>
+
+        <li>
+            <div class="event-card">
+
+            <figure class="event-banner">
+                <a href="#">
+                <img src="https://perfectdailygrind.com/wp-content/uploads/2017/03/t3-e1488947445695.jpg" width="1181" height="843" loading="lazy"
+                    class="img-cover">
+                </a>
+            </figure>
+
+            <a href="#" class="card-tag">Barista Training</a>
+
+            <h3 class="card-title">
+                <a href="#">Jim Morisson Says when the musics over turn off the light</a>
+            </h3>
+
+            </div>
+        </li>
+
+        </ul>
+    </div>
+    </section>
+
+<!-- 
+- #Galeri
+-->
+
+<section class="section galery" id="galery">
+<div class="container">
+
+    <figure class="">
+    <div class="box left-box">
+    <p class="subtitle-galery" id="galery">Testimonials</p>
+
+    <h2 class="title-galery">Satisfied <span>Customers</span></h2>
+
+    <img src="https://i.pinimg.com/736x/e5/e1/63/e5e163312a0854c54e8c42e2f88755ce.jpg" alt="customer photo" class="customer-img">
+    
+    <p class="customer-name">Aki Hayakawa</p>
+
+    <p class="customer-position">CEO, Founder</p>
+
+    <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione obcaecati quae ipsa cupiditate tempora quas autem blanditiis."</p>
+    </div>
+    </figure>
+
+    <figure class="">
+    <div class="box right-box">
+        <p class="subtitle-galery2">Galleries</p>
+    
+        <h2 class="title-galery2">Photo<span> Galleries</span></h2>
+
+        <figure>
+        <img src="https://i.pinimg.com/736x/72/d9/af/72d9af964d384fc2a16fd087c1062a7c.jpg" alt="customer photo" class="galery-img">
+        
+        <img src="https://i.pinimg.com/736x/66/69/aa/6669aa09bc7baabaf050f80c86416806.jpg" alt="customer photo" class="galery-img">
+
+        <img src="https://i.pinimg.com/736x/ef/ba/27/efba27422356f816ca1f70e193ec6069.jpg" alt="customer photo" class="galery-img">
+
+        </figure>   
+
+        <figure>
+            <img src="https://i.pinimg.com/736x/3f/58/f9/3f58f9181c02fe8b3e940de7790a491f.jpg" alt="customer photo" class="galery-img">
+            
+            <img src="https://i.pinimg.com/736x/e0/c5/b5/e0c5b5ee8e4c56894a8550da6c789d73.jpg" alt="customer photo" class="galery-img">
+    
+            <img src="https://i.pinimg.com/736x/c4/31/80/c431804d1cea31a49647cc654721f460.jpg" alt="customer photo" class="galery-img">
+    
+        </figure>  
+    
+        </div>
+    
+    </figure>
+</div>
+
+</section>
+
+<!-- 
+- #ABOUT
+-->
+
+<section class="section about" id="about">
+  <div class="container">
+
+      <figure class=""> 
+
+      <img src="https://i.pinimg.com/736x/dc/91/6a/dc916a8d87df37409494ec2c0f21b2d4.jpg" alt="FOodlicious photo" loading="lazy" class="img-about">
+        
+      </figure>
+
+      <figure>
+      <div class="about-content">
+
+      <p class="about-section-subtitle">Indonesian Delight</p>
+
+      <h2 class="h2 about-section-title">I Develop Application that Help People</h2>
+      
+      <p class="about-section-text">
+          Dliquip ex ea commo do conse namber onequa ute irure dolor in reprehenderit in voluptate velit esse cillum
+          dolore eu
+          fugiat nulla pariatu epteur sint occaecat cupidatat
+      </p>
+
+      <p class="about-section-text">
+        Dliquip ex ea commo do conse namber onequa ute irure dolor in reprehenderit in voluptate velit esse
+      </p>
+      </div>
+      </figure>
+
+  </div>
+</section>
+
+<!-- 
+- #CONTACT
+-->
+<!-- 
+- #CONTACT
+-->
+
+<section class="section-contact" id="contact">
+    <div class="container">
+  
+        <div class="contact-card">
+        
+        <p class="card-subtitle">Contact Us</p>
+  
+        <h2 class="h2 section-title">Drop Me A Line</h2>
+  
+        </div>
+  
+        <div class="wrapper">
+  
+          <form action="" class="contact-form">
+  
+            <input type="text" name="name" placeholder="Name" required class="contact-input">
+  
+            <input type="text" name="email" placeholder="Email" required class="contact-input">
+  
+            <button type="submit" class="btn-submit">Submit Message</button>
+          
+          </form>
+  
+          <ul class="contact-list">
+  
+          <li class="contact-item">
+  
+            <div class="contact-icon">
+              <ion-icon name="location"></ion-icon>
+            </div>
+  
+            <div>
+            <h3 class="contact-item-title">Address</h3>
+  
+            <address class="contact-item-link">
+              Selong, Lombok Timur, Nusa Tenggara Barat
+            </address>
+            </div>
+  
+          </li>
+  
+          <li class="contact-item">
+  
+            <div class="contact-icon">
+              <ion-icon name="location"></ion-icon>
+            </div>
+  
+            <div>
+            <h3 class="contact-item-title">Address</h3>
+  
+            <a href="mailto:bayuuuuu060904@gmail.com" class="contact-item-link">bayuuuuu060904@gmail.com</a>
+            </div>
+            
+          </li>
+  
+          <li class="contact-item">
+  
+            <div class="contact-icon">
+            <ion-icon name="call"></ion-icon>
+            </div>
+  
+            <div>
+            <h3 class="contact-item-title">Phone</h3>
+  
+            <a href="tel:+1234567890" class="contact-item-link">+6287759852266</a>
+            </div>
+  
+          </li>
+  
+          </ul>
+        </div>
+  
+    </div>
+  </section>
+</article>
+</main>
+
+</body>
+</html>
